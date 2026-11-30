@@ -1,0 +1,39 @@
+[
+  {"executable_name": "base", "branch_predictor": "gshare", "register_file_size": 480, "mispredict_penalty": 15},
+
+  {"executable_name": "llc_512k", "branch_predictor": "gshare", "LLC": {"sets": 512, "ways": 16}, "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "llc_1m", "branch_predictor": "gshare", "LLC": {"sets": 1024, "ways": 16}, "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "llc_4m", "branch_predictor": "gshare", "LLC": {"sets": 4096, "ways": 16}, "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "llc_2m_4way", "branch_predictor": "gshare", "LLC": {"sets": 8192, "ways": 4}, "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "llc_2m_8way", "branch_predictor": "gshare", "LLC": {"sets": 4096, "ways": 8}, "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "llc_srrip", "branch_predictor": "gshare", "LLC": {"replacement": "srrip"}, "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "llc_drrip", "branch_predictor": "gshare", "LLC": {"replacement": "drrip"}, "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "llc_ship", "branch_predictor": "gshare", "LLC": {"replacement": "ship"}, "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "llc_rlr", "branch_predictor": "gshare", "LLC": {"replacement": "rlr"}, "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "llc_hawkeye", "branch_predictor": "gshare", "LLC": {"replacement": "hawkeye"}, "register_file_size": 480, "mispredict_penalty": 15},
+
+  {"executable_name": "rob_32", "branch_predictor": "gshare", "rob_size": 32, "lq_size": 16, "sq_size": 12, "scheduler_size": 16, "register_file_size": 160, "mispredict_penalty": 15},
+  {"executable_name": "rob_64", "branch_predictor": "gshare", "rob_size": 64, "lq_size": 32, "sq_size": 24, "scheduler_size": 32, "register_file_size": 192, "mispredict_penalty": 15},
+  {"executable_name": "rob_128", "branch_predictor": "gshare", "rob_size": 128, "lq_size": 64, "sq_size": 36, "scheduler_size": 64, "register_file_size": 256, "mispredict_penalty": 15},
+  {"executable_name": "rob_256", "branch_predictor": "gshare", "rob_size": 256, "lq_size": 96, "sq_size": 54, "scheduler_size": 96, "register_file_size": 384, "mispredict_penalty": 15},
+
+  {"executable_name": "width_1", "branch_predictor": "gshare", "fetch_width": 1, "decode_width": 1, "dispatch_width": 1, "execute_width": 1, "retire_width": 1, "lq_width": 1, "sq_width": 1, "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "width_2", "branch_predictor": "gshare", "fetch_width": 2, "decode_width": 2, "dispatch_width": 2, "execute_width": 2, "retire_width": 2, "lq_width": 1, "sq_width": 1, "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "width_4", "branch_predictor": "gshare", "fetch_width": 4, "decode_width": 4, "dispatch_width": 4, "execute_width": 4, "retire_width": 4, "lq_width": 2, "sq_width": 2, "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "width_8", "branch_predictor": "gshare", "fetch_width": 8, "decode_width": 8, "dispatch_width": 8, "execute_width": 8, "retire_width": 8, "lq_width": 3, "sq_width": 2, "register_file_size": 480, "mispredict_penalty": 15},
+
+  {"executable_name": "bp_bimodal", "branch_predictor": "bimodal", "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "bp_perceptron", "branch_predictor": "perceptron", "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "bp_hashed_perceptron", "branch_predictor": "hashed_perceptron", "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "bp_gshare_rob32", "branch_predictor": "gshare", "rob_size": 32, "lq_size": 16, "sq_size": 12, "scheduler_size": 16, "register_file_size": 160, "mispredict_penalty": 15},
+  {"executable_name": "bp_bimodal_rob32", "branch_predictor": "bimodal", "rob_size": 32, "lq_size": 16, "sq_size": 12, "scheduler_size": 16, "register_file_size": 160, "mispredict_penalty": 15},
+
+  {"executable_name": "pf_l2_next_line", "branch_predictor": "gshare", "L2C": {"prefetcher": "next_line"}, "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "pf_l2_ip_stride", "branch_predictor": "gshare", "L2C": {"prefetcher": "ip_stride"}, "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "pf_l1d_next_line", "branch_predictor": "gshare", "L1D": {"prefetcher": "next_line"}, "register_file_size": 480, "mispredict_penalty": 15},
+  {"executable_name": "pf_l2_next_line_slowdram", "branch_predictor": "gshare", "L2C": {"prefetcher": "next_line"}, "physical_memory": {"data_rate": 1600}, "register_file_size": 480, "mispredict_penalty": 15},
+
+  {"executable_name": "base_slowdram", "branch_predictor": "gshare", "physical_memory": {"data_rate": 1600}, "register_file_size": 480, "mispredict_penalty": 15},
+
+  {"executable_name": "bp_tournament", "branch_predictor": "tournament", "register_file_size": 480, "mispredict_penalty": 15}
+]
