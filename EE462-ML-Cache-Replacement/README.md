@@ -49,7 +49,7 @@ Benchmark workloads used:
 
 ## Repository Structure
 
-'''text
+```text
 report/
     Final Project Report
 
@@ -67,7 +67,7 @@ champsim_modifications/
     - Hawkeye implementation
     - RLR implementation
     - Configuration files
-'''
+```
 
 ---
 
@@ -101,9 +101,9 @@ Install ChampSim
 
 Copy the contents of:
 
-'''text
+```text
 champsim_modifications/replacement/
-'''
+```
 
 into the ChampSim replacement directory.
 
@@ -111,15 +111,15 @@ into the ChampSim replacement directory.
 
 Copy:
 
-'''text
+```text
 hw_configs.json
-'''
+```
 
 from:
 
-'''text
+```text
 champsim_modifications/
-'''
+```
 
 into the configuration directory used by ChampSim.
 
@@ -127,17 +127,17 @@ into the configuration directory used by ChampSim.
 
 Generate build files:
 
-'''bash
+```bash
 ./config.sh hw_configs.json
-'''
+```
 
 ### Step 5
 
 Compile ChampSim:
 
-'''bash
+```bash
 make -j$(nproc)
-'''
+```
 
 ---
 
@@ -145,29 +145,30 @@ make -j$(nproc)
 
 Example command for running Hawkeye:
 
-'''bash
+```bash
 python3 scripts/run_all.py \
     --champsim ~/ChampSim \
     --traces ~/traces \
     --only llc_hawkeye
-'''
+```
 
 Example command for running SHiP:
 
-'''bash
+```bash
 python3 scripts/run_all.py \
     --champsim ~/ChampSim \
     --traces ~/traces \
     --only llc_ship
-'''
+```
 
 Example command for running RLR:
-'''bash
+
+```bash
 python3 scripts/run_all.py \
     --champsim ~/ChampSim \
     --traces ~/traces \
     --only llc_rlr
-'''
+```
 
 ---
 
@@ -176,7 +177,7 @@ python3 scripts/run_all.py \
 The strongest overall traditional replacement policy was ShiP, which achieved:
 
 - Lowest LLC MPKI
-- Lowest LLC MIss Rate
+- Lowest LLC Miss Rate
 - Highest Geometric mean Speedup
 
 Hawkeye achieved:
@@ -190,9 +191,9 @@ and Hawkeye.
 
 Detailed results and analysis are available in:
 
-'''text
+```text
 report/
-'''
+```
 
 ---
 
